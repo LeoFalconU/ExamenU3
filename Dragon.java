@@ -10,7 +10,7 @@ public class Dragon extends Criatura {
     }
     
     public void escupirFuego (){
-        System.out.println("El dragón " +  this.getNombre() + "lanza fuego");
+        System.out.println("El dragón " +  this.getNombre() + " lanza fuego");
         fuego = fuego - 10;
     }
     public void mostrarFuego (){
@@ -19,7 +19,7 @@ public class Dragon extends Criatura {
     }
 
     public void volar (){
-        System.out.println("El dragón" + this.getNombre() + "vuela por el cielo");
+        System.out.println("El dragón " + this.getNombre() + " vuela por el cielo");
     }
 
 }
