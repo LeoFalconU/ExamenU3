@@ -5,13 +5,16 @@ public class Main {
         PedirDatos pd = new PedirDatos();
 
 
+        int opcion = 0;
+do {
+    
 
         System.out.println("¿Que haras el día de hoy?");
         System.out.println("1-Crear Dragon");
         System.out.println("2-Crear Elfo");
         System.out.println("3-Mostrar el total de Criaturas");
-        int opcion = pd.pedirEntero("Elige una opción", 0, 4);
-        Criatura totalCriaturas;
+        opcion = pd.pedirEntero("Elige una opción");
+
 
 
             switch (opcion){
@@ -28,8 +31,9 @@ public class Main {
                     d1.presentarse();
                     d1.escupirFuego();
                     d1.mostrarFuego();
+                    d1.contadorCriatura();
 
-
+                    
                 break;
 
                 case 2:
@@ -46,18 +50,19 @@ public class Main {
                     e1.disparar();
                     e1.entrenarAgilidad();
                     e1.mostrarAgilidad();
+                    e1.contadorCriatura();
 
 
                 break;
 
                 case 3:
-                Criatura c1 = new Criatura();
-                c1.contadorCriatura();
+                System.out.println("Total de Criaturas: ");
+                break;
                 default:
-                System.out.println("Error, volvamos a iniciar");
+                System.out.println("Hasta Luego");
                 break;
     } 
-            
+} while (opcion !=4);            
 
 
     }

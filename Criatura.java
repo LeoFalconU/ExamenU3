@@ -4,7 +4,7 @@ public class Criatura {
     private int edad;
     private String tipo;
     private int nivel;
-    int totalCriaturas = 0;
+    static int totalCriaturas;
 
     public Criatura (){
 
@@ -23,7 +23,7 @@ public class Criatura {
         System.out.println("Edad: " + edad);
         System.out.println("Tipo: " + tipo);
         System.out.println("Nivel: " + nivel);
-        totalCriaturas = totalCriaturas +1;
+
     }
 
     public void presentarse (){
@@ -69,8 +69,8 @@ public class Criatura {
     public int getNivel () {
         return this.nivel;
     }
-
     public void contadorCriatura (){
-        System.out.println("El total de criaturas es: " + totalCriaturas );
+        this.totalCriaturas = totalCriaturas;
     }
+   
 }
